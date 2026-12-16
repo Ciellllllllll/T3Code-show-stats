@@ -1,0 +1,18 @@
+{
+  "name": "t3code-show-stats",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Non-destructive stats bar plugin for the T3 Code desktop app (Stable / Nightly, Windows).",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "dry-run": "node src/install.mjs --dry-run",
+    "install-plugin": "node src/install.mjs",
+    "uninstall-plugin": "node src/uninstall.mjs",
+    "launcher": "node src/launcher.mjs",
+    "launch": "node src/launcher.mjs"
+  }
+}
