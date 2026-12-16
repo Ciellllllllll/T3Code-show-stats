@@ -290,7 +290,9 @@ test(
   'CLI --dry-run, install, idempotent reinstall and uninstall restore temporary shortcuts',
   { skip: process.platform !== 'win32', timeout: 120000 },
   () => {
-    const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), 't3code-show-stats-install-'));
+    const tempRoot = fs.realpathSync.native(
+      fs.mkdtempSync(path.join(os.tmpdir(), 't3code-show-stats-install-')),
+    );
     const tempHome = path.join(tempRoot, 'Home');
     const backupPath = path.join(tempHome, '.t3', 't3code-show-stats-backup.json');
     try {
