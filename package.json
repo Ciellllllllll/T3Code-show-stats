@@ -2,6 +2,7 @@
   "name": "t3code-show-stats",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Non-destructive stats bar plugin for the T3 Code desktop app (Stable / Nightly, Windows).",
   "engines": {

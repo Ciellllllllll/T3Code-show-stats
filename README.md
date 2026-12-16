@@ -27,7 +27,7 @@ Click the bar (or chevron) for the thread breakdown popover (`Esc` or outside cl
 Requires **Windows 10/11** (with Windows Script Host / VBScript enabled) and **Node.js 24+**.
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/Ciellllllllll/T3Code-show-stats.git
 cd T3Code-show-stats
 
 # Preview shortcut changes
